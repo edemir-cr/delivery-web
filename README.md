@@ -28,6 +28,6 @@ PHP, MySQL, JavaScript, HTML e CSS.
 
 <div align="center">
 
-**Edemir de Carvalho Rodrigues**
+**Desenvolvido por Edemir de Carvalho Rodrigues**
 
 </div>
