@@ -9,6 +9,18 @@
 ## Para que serve
 Vender comida pela internet: o cliente monta o pedido e a loja acompanha a entrega.
 
+## Padrão do projeto
+**MVC (Model, View, Controller)**
+
+```
+public/           entrada do site (front controller)
+app/Models/       regras e consultas ao banco
+app/Controllers/  recebem os pedidos
+app/Views/        telas
+includes/         conexão e funções comuns
+database/         script do banco
+```
+
 ## Tecnologias
 PHP, MySQL, JavaScript, HTML e CSS.
 
